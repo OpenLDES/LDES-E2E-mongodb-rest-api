@@ -96,7 +96,7 @@ which responds with something like:
           "relation": "https://w3id.org/tree#Relation"
         }
       ],
-      "_class": "be.vlaanderen.OpenLDES.ldes.server.infra.mongo.fragment.entity.LdesFragmentEntity"
+      "_class": "org.openldes.ldes.server.infra.mongo.fragment.entity.LdesFragmentEntity"
     },
     {
       "_id": "/mobility-hindrances/by-time?generatedAtTime=2023-04-17T11:05:45.879Z",
@@ -113,7 +113,7 @@ which responds with something like:
       "parentId": "/mobility-hindrances/by-time",
       "numberOfMembers": 1016,
       "relations": [],
-      "_class": "be.vlaanderen.OpenLDES.ldes.server.infra.mongo.fragment.entity.LdesFragmentEntity"
+      "_class": "org.openldes.ldes.server.infra.mongo.fragment.entity.LdesFragmentEntity"
     }
   ]
 }
