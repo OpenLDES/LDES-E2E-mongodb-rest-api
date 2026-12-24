@@ -6,12 +6,12 @@ The tool can be run as a Docker container, using a pre-built container or after 
 
 To create a Docker image, run the following command:
 ```bash
-docker build --tag vsds/mongodb-rest-api:latest .
+docker build --tag openldes/mongodb-rest-api:latest .
 ```
 
 To run the Docker image, you can run it interactively, e.g.:
 ```bash
-docker run --rm -it vsds/mongodb-rest-api:latest
+docker run --rm -it openldes/mongodb-rest-api:latest
 ```
 
 All available environment variables are (see [below](#run) for details):
@@ -96,7 +96,7 @@ which responds with something like:
           "relation": "https://w3id.org/tree#Relation"
         }
       ],
-      "_class": "be.vlaanderen.informatievlaanderen.ldes.server.infra.mongo.fragment.entity.LdesFragmentEntity"
+      "_class": "be.vlaanderen.OpenLDES.ldes.server.infra.mongo.fragment.entity.LdesFragmentEntity"
     },
     {
       "_id": "/mobility-hindrances/by-time?generatedAtTime=2023-04-17T11:05:45.879Z",
@@ -113,7 +113,7 @@ which responds with something like:
       "parentId": "/mobility-hindrances/by-time",
       "numberOfMembers": 1016,
       "relations": [],
-      "_class": "be.vlaanderen.informatievlaanderen.ldes.server.infra.mongo.fragment.entity.LdesFragmentEntity"
+      "_class": "be.vlaanderen.OpenLDES.ldes.server.infra.mongo.fragment.entity.LdesFragmentEntity"
     }
   ]
 }

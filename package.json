@@ -9,7 +9,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Informatievlaanderen/VSDS-LDES-E2E-mongodb-rest-api.git"
+    "url": "git+https://github.com/OpenLDES/LDES-E2E-mongodb-rest-api.git"
   },
   "keywords": [
     "MongoDB",
@@ -19,15 +19,15 @@
   "author": "Ranko Orlic",
   "license": "EUPL-1.2",
   "bugs": {
-    "url": "https://github.com/Informatievlaanderen/VSDS-LDES-E2E-mongodb-rest-api/issues"
+    "url": "https://github.com/OpenLDES/LDES-E2E-mongodb-rest-api/issues"
   },
-  "homepage": "https://github.com/Informatievlaanderen/VSDS-LDES-E2E-mongodb-rest-api#readme",
+  "homepage": "https://github.com/OpenLDES/LDES-E2E-mongodb-rest-api#readme",
   "dependencies": {
     "@types/minimist": "^1.2.5",
-    "@types/node": "^22.10.2",
-    "fastify": "^5.2.0",
+    "@types/node": "^26.6.12",
+    "fastify": "^5.12.10",
     "minimist": "^1.2.8",
-    "mongodb": "^6.12.0",
-    "typescript": "^5.7.2"
+    "mongodb": "^8.0.0",
+    "typescript": "^7.1.2"
   }
 }
